@@ -15,3 +15,37 @@ header, main, footer {
 @media (max-width: 600px) {
     /* Add styles for smaller screens */
 }
+
+
+
+#hero {
+
+    background-color: #b49aed;
+
+}
+
+#about {
+
+    background-color: #b49aed;
+
+} 
+
+#skills {
+
+    background-color: #b49aed;
+
+}
+
+#experience {
+
+    background-color: #b49aed;
+
+}
+
+.social-links a {
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+}
